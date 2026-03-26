@@ -5,3 +5,5 @@ class Jarmu {
         this.ar = -1;
     }
 }
+
+export default Jarmu
